@@ -1,0 +1,664 @@
+/* ==========================================================================
+   ADDA & BITES — Homepage Cinematic Editorial Compositions
+   ========================================================================== */
+
+/* Seamless dark-studio cutout blending */
+.cutout-blend {
+  mix-blend-mode: lighten;
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 54%, transparent 76%);
+  mask-image: radial-gradient(ellipse at center, #000 54%, transparent 76%);
+}
+
+.plate-blend {
+  mix-blend-mode: lighten;
+  border-radius: 50%;
+  -webkit-mask-image: radial-gradient(circle at center, #000 58%, transparent 73%);
+  mask-image: radial-gradient(circle at center, #000 58%, transparent 73%);
+}
+
+.line-mask {
+  display: block;
+  overflow: hidden;
+}
+
+.line-inner {
+  display: block;
+}
+
+/* ==========================================================================
+   1. Full-Screen Cinematic Hero
+   ========================================================================== */
+.cine-hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  padding: 7.5rem 0 4.5rem;
+  background-color: var(--bg-primary);
+  background-image:
+    radial-gradient(circle at 72% 48%, rgba(191, 160, 120, 0.09) 0%, rgba(25, 25, 23, 0) 56%),
+    radial-gradient(circle at 18% 82%, rgba(119, 124, 81, 0.07) 0%, rgba(25, 25, 23, 0) 48%);
+  overflow: hidden;
+}
+
+.cine-hero__grid {
+  display: grid;
+  grid-template-columns: 1.02fr 1.15fr;
+  align-items: center;
+  gap: 2.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.cine-hero__copy {
+  max-width: 560px;
+}
+
+.cine-hero__title {
+  font-size: clamp(3.4rem, 6.4vw, 6.1rem);
+  font-weight: 500;
+  line-height: 0.96;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.75rem;
+  color: var(--text-primary);
+}
+
+.cine-hero__title em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.cine-hero__desc {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--text-muted);
+  max-width: 440px;
+  margin-bottom: 2.25rem;
+}
+
+.cine-hero__actions {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+
+.cine-hero__meta {
+  display: flex;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.82rem;
+  color: var(--text-subtle);
+}
+
+.cine-hero__meta strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 0.15rem;
+}
+
+/* Hero Layered Food Composition */
+.hero-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 0.92;
+  display: grid;
+  place-items: center;
+}
+
+.hero-stage__dish {
+  position: relative;
+  z-index: 3;
+  width: min(590px, 95%);
+}
+
+.hero-stage__dish img {
+  width: 100%;
+  height: auto;
+  filter: contrast(1.06) saturate(1.06);
+}
+
+.hero-ing {
+  position: absolute;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.hero-ing--garlic-1 {
+  width: clamp(95px, 14vw, 155px);
+  top: 6%;
+  left: 2%;
+  transform: rotate(-16deg);
+}
+
+.hero-ing--tomato-1 {
+  width: clamp(110px, 16vw, 180px);
+  bottom: 4%;
+  right: 0%;
+  transform: rotate(12deg);
+}
+
+.hero-ing--garlic-2 {
+  width: clamp(78px, 10vw, 118px);
+  bottom: 10%;
+  left: 6%;
+  z-index: 2;
+  opacity: 0.85;
+  transform: rotate(28deg);
+}
+
+.hero-ing--tomato-2 {
+  width: clamp(82px, 11vw, 125px);
+  top: 10%;
+  right: 4%;
+  z-index: 2;
+  opacity: 0.85;
+  transform: rotate(-22deg);
+}
+
+.cine-hero__scroll-hint {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--text-subtle);
+  z-index: 3;
+}
+
+.cine-hero__scroll-line {
+  width: 1px;
+  height: 36px;
+  background: linear-gradient(180deg, var(--accent) 0%, transparent 100%);
+}
+
+/* ==========================================================================
+   2. Overlapping Editorial Story Section
+   ========================================================================== */
+.cine-story {
+  background: var(--bg-secondary);
+  overflow: hidden;
+}
+
+.cine-story__wrap {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.25fr 0.9fr;
+  align-items: center;
+}
+
+.cine-story__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #141412;
+}
+
+.cine-story__media img {
+  width: 100%;
+  height: 112%;
+  object-fit: cover;
+}
+
+.cine-story__panel {
+  position: relative;
+  z-index: 3;
+  margin-left: -6.5rem;
+  background: var(--bg-ivory);
+  color: var(--text-dark);
+  padding: clamp(2.25rem, 4.5vw, 4rem);
+  box-shadow: var(--shadow-lg);
+}
+
+.cine-story__panel h2 {
+  color: var(--text-dark);
+  font-size: clamp(2.1rem, 3.8vw, 3.2rem);
+  margin-bottom: 1.25rem;
+}
+
+.cine-story__panel .script-label {
+  color: var(--natural);
+}
+
+.cine-story__panel p {
+  color: var(--text-dark-muted);
+  font-size: 0.98rem;
+  line-height: 1.75;
+}
+
+.cine-story__quote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.35rem;
+  line-height: 1.45;
+  color: var(--text-dark);
+  border-left: 2px solid var(--accent-dark);
+  padding-left: 1.15rem;
+  margin: 1.5rem 0;
+}
+
+/* ==========================================================================
+   3. Vertical Cinematic Menu Journey (Alternating Plates)
+   ========================================================================== */
+.cine-menu-journey {
+  background: var(--bg-primary);
+  overflow: hidden;
+}
+
+.dish-showcase {
+  display: grid;
+  gap: clamp(5rem, 10vw, 9rem);
+}
+
+.dish-stage {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(2.5rem, 6vw, 5.5rem);
+  position: relative;
+}
+
+.dish-stage--reverse .dish-stage__visual {
+  order: 2;
+}
+
+.dish-stage--reverse .dish-stage__content {
+  order: 1;
+}
+
+.dish-stage--center {
+  grid-template-columns: 1fr;
+  text-align: center;
+  justify-items: center;
+  gap: 2.5rem;
+}
+
+.dish-stage--center .dish-stage__content {
+  max-width: 580px;
+}
+
+.dish-stage__visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.dish-stage__plate {
+  width: min(460px, 86vw);
+  aspect-ratio: 1 / 1;
+  position: relative;
+  z-index: 2;
+}
+
+.dish-stage--center .dish-stage__plate {
+  width: min(540px, 88vw);
+}
+
+.dish-stage__plate img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dish-stage__plate--framed img {
+  border-radius: 50%;
+  border: 1px solid var(--border-accent);
+  box-shadow: var(--shadow-lg);
+}
+
+.dish-stage__accent {
+  position: absolute;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.dish-stage__accent--tl {
+  width: 120px;
+  top: -6%;
+  left: 4%;
+}
+
+.dish-stage__accent--br {
+  width: 135px;
+  bottom: -6%;
+  right: 4%;
+}
+
+.dish-stage__num {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  letter-spacing: 0.22em;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 0.6rem;
+}
+
+.dish-stage__content h3 {
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  margin-bottom: 1rem;
+}
+
+.dish-stage__content p {
+  font-size: 1rem;
+  max-width: 440px;
+  margin-bottom: 1.5rem;
+}
+
+.dish-stage--center .dish-stage__content p {
+  margin-inline: auto;
+}
+
+.dish-stage__meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.dish-stage__price {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.cine-menu-journey__cta {
+  text-align: center;
+  margin-top: 5.5rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--border);
+}
+
+/* ==========================================================================
+   4. Signature Ingredients Storytelling Section
+   ========================================================================== */
+.cine-ingredients {
+  background: var(--bg-secondary);
+  overflow: hidden;
+  text-align: center;
+}
+
+.cine-ingredients__header {
+  max-width: 620px;
+  margin: 0 auto 3.5rem;
+}
+
+.cine-ingredients__header h2 {
+  font-size: clamp(2.4rem, 4.5vw, 3.9rem);
+}
+
+.ingredients-stage {
+  position: relative;
+  min-height: 540px;
+  display: grid;
+  place-items: center;
+  margin-inline: auto;
+  max-width: 980px;
+}
+
+.ingredients-stage__center {
+  position: relative;
+  z-index: 3;
+  width: min(410px, 78vw);
+  aspect-ratio: 1 / 1;
+}
+
+.ingredients-stage__center img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ing-orbit {
+  position: absolute;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.ing-orbit--1 { width: 170px; top: 4%; left: 6%; }
+.ing-orbit--2 { width: 185px; top: 6%; right: 6%; }
+.ing-orbit--3 { width: 165px; bottom: 6%; left: 8%; }
+.ing-orbit--4 { width: 175px; bottom: 4%; right: 8%; }
+
+.ingredients-notes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.5rem;
+  margin-top: 4rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--border);
+  text-align: left;
+}
+
+.ingredients-notes h4 {
+  font-size: 1.45rem;
+  color: var(--accent);
+  margin-bottom: 0.4rem;
+}
+
+.ingredients-notes p {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* ==========================================================================
+   5. Adda Experience & Group Combos
+   ========================================================================== */
+.cine-adda {
+  background: var(--bg-primary);
+  overflow: hidden;
+}
+
+.cine-adda__grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.95fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.cine-adda__photos {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.cine-adda__main-photo {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.cine-adda__main-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cine-adda__inset-photo {
+  width: 54%;
+  aspect-ratio: 16 / 10;
+  margin-top: -5rem;
+  margin-left: auto;
+  margin-right: -1.5rem;
+  position: relative;
+  z-index: 2;
+  border: 6px solid var(--bg-primary);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.cine-adda__inset-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cine-adda__card {
+  background: var(--bg-ivory);
+  color: var(--text-dark);
+  padding: clamp(2.25rem, 4vw, 3.5rem);
+  box-shadow: var(--shadow-lg);
+}
+
+.cine-adda__card h2,
+.cine-adda__card h3 {
+  color: var(--text-dark);
+}
+
+.cine-adda__card h2 {
+  font-size: clamp(2rem, 3.4vw, 2.9rem);
+  margin-bottom: 1rem;
+}
+
+.cine-adda__card p {
+  color: var(--text-dark-muted);
+}
+
+.cine-adda__combo-box {
+  margin: 1.75rem 0;
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--border-dark);
+  border-bottom: 1px solid var(--border-dark);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.cine-adda__combo-price {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.cine-adda__combo-price span {
+  font-size: 1rem;
+  text-decoration: line-through;
+  opacity: 0.55;
+  margin-left: 0.4rem;
+}
+
+.cine-adda__actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.cine-adda__card .btn--primary {
+  background: var(--text-dark);
+  color: var(--bg-ivory);
+  border-color: var(--text-dark);
+}
+
+.cine-adda__card .btn--primary:hover {
+  background: #2f2c28;
+}
+
+.cine-adda__card .btn--ghost {
+  border-color: var(--border-dark);
+  color: var(--text-dark);
+}
+
+/* ==========================================================================
+   6. Guest Impressions (Editorial Quote Strip)
+   ========================================================================== */
+.cine-quotes {
+  background: var(--bg-secondary);
+  text-align: center;
+}
+
+.testimonial-wrap {
+  max-width: 780px;
+  margin-inline: auto;
+}
+
+.testimonial-slide {
+  display: none;
+}
+
+.testimonial-slide.is-active {
+  display: block;
+}
+
+.testimonial-slide blockquote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.65rem, 3vw, 2.35rem);
+  line-height: 1.35;
+  color: var(--text-primary);
+  margin: 1.5rem 0 1.25rem;
+}
+
+.testimonial-author {
+  font-size: 0.78rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.testimonial-controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+/* ==========================================================================
+   7. Cinematic Reservation Banner — "Your Table Awaits."
+   ========================================================================== */
+.cine-reservation {
+  position: relative;
+  min-height: 76vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  overflow: hidden;
+  background: #121210;
+}
+
+.cine-reservation__bg {
+  position: absolute;
+  inset: -8% 0;
+  width: 100%;
+  height: 116%;
+  object-fit: cover;
+  opacity: 0.42;
+}
+
+.cine-reservation__scrim {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(25, 25, 23, 0.45) 0%, rgba(25, 25, 23, 0.92) 82%);
+}
+
+.cine-reservation__inner {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+  padding: 3rem 1.5rem;
+}
+
+.cine-reservation__inner h2 {
+  font-size: clamp(3rem, 6vw, 5.2rem);
+  margin-bottom: 1.25rem;
+}
+
+.cine-reservation__inner p {
+  font-size: 1.05rem;
+  margin-bottom: 2.25rem;
+}

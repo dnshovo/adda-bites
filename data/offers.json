@@ -1,0 +1,99 @@
+[
+  {
+    "id": "offer-student-adda",
+    "title": "Student Adda Discount",
+    "badge": "15% OFF",
+    "couponCode": "STUDENT15",
+    "discountText": "15% off on orders above ৳500",
+    "description": "Gather your campus crew after class. Enjoy 15% off burgers, pasta, starters, and drinks.",
+    "validity": "Sun – Thu, 12:00 PM – 6:00 PM",
+    "terms": "Minimum order ৳500. Valid for dine-in, takeaway, and online orders. Cannot be combined with other codes.",
+    "applicableCategories": [
+      "burgers",
+      "pasta",
+      "starters",
+      "beverages"
+    ],
+    "image": "assets/images/food/burgers/classic-chicken-burger.webp",
+    "targetCategory": "burgers"
+  },
+  {
+    "id": "offer-weekend-combo",
+    "title": "Weekend Combo",
+    "badge": "৳150 OFF",
+    "couponCode": "WEEKEND20",
+    "discountText": "Flat ৳150 off on orders ৳1,000+",
+    "description": "Turn Friday and Saturday nights into a proper feast with flat ৳150 savings on group orders.",
+    "validity": "Fri – Sat, All Day",
+    "terms": "Minimum order ৳1,000. Single coupon per checkout.",
+    "applicableCategories": [
+      "pizza",
+      "grill",
+      "combos"
+    ],
+    "image": "assets/images/food/pizza/bbq-chicken-pizza.webp",
+    "targetCategory": "pizza"
+  },
+  {
+    "id": "offer-friends-feast",
+    "title": "Friends Feast",
+    "badge": "SAVE ৳250",
+    "couponCode": "ADDA10",
+    "discountText": "Friends Adda Combo at ৳1,299",
+    "description": "Four burgers, a large BBQ chicken pizza, loaded fries, and four mint lemonades in one shared spread.",
+    "validity": "Daily",
+    "terms": "Pre-discounted combo price. Additional percentage coupons do not stack on combo items.",
+    "applicableCategories": [
+      "combos"
+    ],
+    "image": "assets/images/food/combos/adda-combo-banner.webp",
+    "targetCategory": "combos"
+  },
+  {
+    "id": "offer-birthday-special",
+    "title": "Birthday Special",
+    "badge": "FREE DESSERT",
+    "couponCode": "ADDA10",
+    "discountText": "10% off + complimentary Lava Cake note",
+    "description": "Celebrate around our table with 10% off your group order and a warm Chocolate Lava Cake moment.",
+    "validity": "Valid on reservation & dine-in",
+    "terms": "Mention Birthday occasion when reserving a table or apply ADDA10 on orders above ৳400.",
+    "applicableCategories": [
+      "desserts",
+      "combos"
+    ],
+    "image": "assets/images/food/desserts/chocolate-lava-cake.svg",
+    "targetCategory": "desserts"
+  },
+  {
+    "id": "offer-lunch-deal",
+    "title": "Weekday Lunch Deal",
+    "badge": "10% OFF",
+    "couponCode": "ADDA10",
+    "discountText": "10% off Rice Bowls & Grill",
+    "description": "Quick, satisfying midday plates crafted for office teams and university lunch breaks.",
+    "validity": "Sun – Thu, 11:30 AM – 3:30 PM",
+    "terms": "Minimum order ৳400. Apply code ADDA10 at checkout.",
+    "applicableCategories": [
+      "rice",
+      "grill"
+    ],
+    "image": "assets/images/food/rice/bbq-chicken-rice-bowl.svg",
+    "targetCategory": "rice"
+  },
+  {
+    "id": "offer-family-combo",
+    "title": "Family Adda Feast",
+    "badge": "SAVE ৳350",
+    "couponCode": null,
+    "discountText": "Complete Family Spread at ৳1,899",
+    "description": "Peri-peri grilled chicken, two pastas, fried rice platter, crispy wings, and four beverages.",
+    "validity": "Daily",
+    "terms": "Special bundled pricing.",
+    "applicableCategories": [
+      "combos"
+    ],
+    "image": "assets/images/food/grill/peri-peri-grilled-chicken.svg",
+    "targetCategory": "combos"
+  }
+]

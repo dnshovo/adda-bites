@@ -1,0 +1,70 @@
+{
+  "brand": {
+    "name": "ADDA & BITES",
+    "tagline": "Good Food. Great Adda.",
+    "type": "Modern Multi-Cuisine Restaurant",
+    "currency": "৳",
+    "currencyCode": "BDT",
+    "projectNotice": "University Multimedia & Creative Technology Project — Frontend portfolio website."
+  },
+  "contact": {
+    "address": "House 24, Road 11, Banani, Dhaka 1213",
+    "phone": "+880 1700-000123",
+    "email": "hello@addaandbites.com",
+    "mapLabel": "Banani, Dhaka 1213"
+  },
+  "hours": {
+    "display": "Daily: 11:00 AM – 11:30 PM",
+    "openTime": "11:00",
+    "closeTime": "23:30",
+    "days": "Saturday – Friday (Open All Week)"
+  },
+  "delivery": {
+    "fee": 60,
+    "freeThreshold": 1200,
+    "areas": [
+      "Banani",
+      "Gulshan 1 & 2",
+      "Dhanmondi",
+      "Uttara",
+      "Bashundhara R/A",
+      "Mirpur DOHS",
+      "Mohammadpur",
+      "Baridhara"
+    ]
+  },
+  "coupons": [
+    {
+      "code": "ADDA10",
+      "title": "10% Off Your Order",
+      "type": "percent",
+      "value": 10,
+      "minOrder": 400,
+      "description": "10% discount on orders of ৳400 or more.",
+      "terms": "Valid on all menu items except already-discounted Adda Combos. Cannot be combined with other promo codes."
+    },
+    {
+      "code": "STUDENT15",
+      "title": "Student Adda 15% Off",
+      "type": "percent",
+      "value": 15,
+      "minOrder": 500,
+      "description": "15% discount for university adda sessions on orders above ৳500.",
+      "terms": "Valid for university students. Minimum order ৳500. Single use per checkout."
+    },
+    {
+      "code": "WEEKEND20",
+      "title": "Weekend Feast ৳150 Off",
+      "type": "fixed",
+      "value": 150,
+      "minOrder": 1000,
+      "description": "Flat ৳150 off on group orders of ৳1,000 or more.",
+      "terms": "Applicable on orders of ৳1,000 or more."
+    }
+  ],
+  "social": [
+    { "name": "Instagram", "url": "#instagram" },
+    { "name": "Facebook", "url": "#facebook" },
+    { "name": "YouTube", "url": "#youtube" }
+  ]
+}

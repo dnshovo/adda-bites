@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#E9AA42" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#2C1D1B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#2C1D1B"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <circle cx="400" cy="276" r="155" fill="none" stroke="#F6ECDC" stroke-opacity="0.28" stroke-width="2"/>
+  <circle cx="400" cy="276" r="128" fill="#FFFCF7" fill-opacity="0.06" stroke="#E9AA42" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="400" cy="276" r="88" fill="#E9AA42" fill-opacity="0.18"/>
+  <path d="M358 276 Q400 228 442 276 Q400 324 358 276 Z" fill="#F6ECDC" fill-opacity="0.85"/>
+  <text x="400" y="455" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="600" fill="#F6ECDC">Chocolate Lava Cake</text>
+  <text x="400" y="490" text-anchor="middle" font-family="sans-serif" font-size="14" letter-spacing="2.5" fill="#F6ECDC">SWEET FINISH • LOCAL FALLBACK</text>
+</svg>

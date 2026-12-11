@@ -1,0 +1,1630 @@
+[
+  {
+    "id": "burger-01",
+    "categoryId": "burgers",
+    "name": "Classic Chicken Burger",
+    "description": "Juicy herb-marinated chicken patty, melted cheddar, crisp iceberg lettuce, vine tomato, and house terracotta mayo in a toasted brioche bun.",
+    "price": 250,
+    "originalPrice": null,
+    "badge": "Best Seller",
+    "image": "assets/images/food/burgers/classic-chicken-burger.webp",
+    "ingredients": [
+      "Chicken Patty",
+      "Brioche Bun",
+      "Cheddar Cheese",
+      "Iceberg Lettuce",
+      "Tomato",
+      "House Mayo"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy",
+      "Egg"
+    ],
+    "preparationTime": "15–20 mins",
+    "isVegetarian": false,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": true,
+    "sizes": [
+      {
+        "label": "Regular",
+        "priceDelta": 0
+      },
+      {
+        "label": "With Fries",
+        "priceDelta": 80
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-cheese",
+        "name": "Extra Cheese",
+        "price": 50
+      },
+      {
+        "id": "extra-sauce",
+        "name": "Extra House Sauce",
+        "price": 30
+      },
+      {
+        "id": "extra-chicken",
+        "name": "Extra Chicken Patty",
+        "price": 120
+      }
+    ]
+  },
+  {
+    "id": "burger-02",
+    "categoryId": "burgers",
+    "name": "Smoky Beef Burger",
+    "description": "Flame-seared beef patty glazed with smoky BBQ reduction, caramelized onions, pickles, and aged cheddar.",
+    "price": 350,
+    "originalPrice": 390,
+    "badge": "Chef's Special",
+    "image": "assets/images/food/burgers/smoky-beef-burger.svg",
+    "ingredients": [
+      "Beef Patty",
+      "Brioche Bun",
+      "Smoky BBQ Glaze",
+      "Caramelized Onion",
+      "Cheddar",
+      "Pickles"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy"
+    ],
+    "preparationTime": "18–22 mins",
+    "isVegetarian": false,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": true,
+    "sizes": [
+      {
+        "label": "Single Patty",
+        "priceDelta": 0
+      },
+      {
+        "label": "With Fries",
+        "priceDelta": 80
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-cheese",
+        "name": "Extra Cheese",
+        "price": 50
+      },
+      {
+        "id": "extra-sauce",
+        "name": "Extra Smoky Sauce",
+        "price": 30
+      },
+      {
+        "id": "extra-spicy",
+        "name": "Extra Spicy Jalapenos",
+        "price": 35
+      }
+    ]
+  },
+  {
+    "id": "burger-03",
+    "categoryId": "burgers",
+    "name": "Crispy Chicken Burger",
+    "description": "Buttermilk-brined crunchy fried chicken thigh with slaw, pickles, and spicy garlic aioli.",
+    "price": 280,
+    "originalPrice": null,
+    "badge": null,
+    "image": "assets/images/food/burgers/crispy-chicken-burger.svg",
+    "ingredients": [
+      "Crispy Chicken Thigh",
+      "Brioche Bun",
+      "Cabbage Slaw",
+      "Pickles",
+      "Garlic Aioli"
+    ],
+    "allergens": [
+      "Gluten",
+      "Egg",
+      "Dairy"
+    ],
+    "preparationTime": "15–20 mins",
+    "isVegetarian": false,
+    "isSpicy": true,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Regular",
+        "priceDelta": 0
+      },
+      {
+        "label": "With Fries",
+        "priceDelta": 80
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-cheese",
+        "name": "Extra Cheese",
+        "price": 50
+      },
+      {
+        "id": "extra-sauce",
+        "name": "Extra Garlic Aioli",
+        "price": 30
+      },
+      {
+        "id": "less-spicy",
+        "name": "Less Spicy",
+        "price": 0
+      }
+    ]
+  },
+  {
+    "id": "burger-04",
+    "categoryId": "burgers",
+    "name": "Double Cheese Beef Burger",
+    "description": "Two smashed beef patties layered with double melted cheddar, grilled onions, and signature burger sauce.",
+    "price": 420,
+    "originalPrice": null,
+    "badge": null,
+    "image": "assets/images/food/burgers/double-cheese-beef-burger.svg",
+    "ingredients": [
+      "Double Beef Patty",
+      "Double Cheddar",
+      "Grilled Onion",
+      "Brioche Bun",
+      "Signature Sauce"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy",
+      "Egg"
+    ],
+    "preparationTime": "20–25 mins",
+    "isVegetarian": false,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Double Patty",
+        "priceDelta": 0
+      },
+      {
+        "label": "Combo w/ Fries & Drink",
+        "priceDelta": 130
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-cheese",
+        "name": "Extra Cheese",
+        "price": 50
+      },
+      {
+        "id": "extra-sauce",
+        "name": "Extra Sauce",
+        "price": 30
+      }
+    ]
+  },
+  {
+    "id": "pizza-01",
+    "categoryId": "pizza",
+    "name": "BBQ Chicken Pizza",
+    "description": "Hand-stretched crust topped with smoky BBQ sauce, char-grilled chicken, red onions, cilantro, and mozzarella.",
+    "price": 650,
+    "originalPrice": null,
+    "badge": "Best Seller",
+    "image": "assets/images/food/pizza/bbq-chicken-pizza.webp",
+    "ingredients": [
+      "Pizza Dough",
+      "Smoky BBQ Sauce",
+      "Grilled Chicken",
+      "Mozzarella",
+      "Red Onion",
+      "Cilantro"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy"
+    ],
+    "preparationTime": "20–25 mins",
+    "isVegetarian": false,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": true,
+    "sizes": [
+      {
+        "label": "8\" Personal",
+        "priceDelta": 0
+      },
+      {
+        "label": "12\" Large",
+        "priceDelta": 240
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-cheese",
+        "name": "Extra Mozzarella",
+        "price": 90
+      },
+      {
+        "id": "extra-chicken",
+        "name": "Extra Chicken",
+        "price": 120
+      },
+      {
+        "id": "extra-sauce",
+        "name": "Extra Garlic Dip",
+        "price": 40
+      }
+    ]
+  },
+  {
+    "id": "pizza-02",
+    "categoryId": "pizza",
+    "name": "Meat Lovers Pizza",
+    "description": "Loaded with spiced beef, smoked chicken sausage, grilled chicken, bell peppers, and rich tomato marinara.",
+    "price": 780,
+    "originalPrice": 840,
+    "badge": "Chef's Special",
+    "image": "assets/images/food/pizza/meat-lovers-pizza.svg",
+    "ingredients": [
+      "Pizza Dough",
+      "Tomato Marinara",
+      "Spiced Beef",
+      "Chicken Sausage",
+      "Grilled Chicken",
+      "Mozzarella"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy"
+    ],
+    "preparationTime": "22–26 mins",
+    "isVegetarian": false,
+    "isSpicy": true,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "8\" Personal",
+        "priceDelta": 0
+      },
+      {
+        "label": "12\" Large",
+        "priceDelta": 260
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-cheese",
+        "name": "Extra Mozzarella",
+        "price": 90
+      },
+      {
+        "id": "extra-spicy",
+        "name": "Extra Chili Flakes & Jalapeno",
+        "price": 40
+      }
+    ]
+  },
+  {
+    "id": "pizza-03",
+    "categoryId": "pizza",
+    "name": "Four Cheese Pizza",
+    "description": "Creamy garlic base layered with mozzarella, aged cheddar, parmesan, and feta finished with fresh basil.",
+    "price": 620,
+    "originalPrice": null,
+    "badge": null,
+    "image": "assets/images/food/pizza/four-cheese-pizza.svg",
+    "ingredients": [
+      "Pizza Dough",
+      "Mozzarella",
+      "Cheddar",
+      "Parmesan",
+      "Feta",
+      "Fresh Basil"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy"
+    ],
+    "preparationTime": "18–22 mins",
+    "isVegetarian": true,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "8\" Personal",
+        "priceDelta": 0
+      },
+      {
+        "label": "12\" Large",
+        "priceDelta": 220
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-cheese",
+        "name": "Extra Cheese",
+        "price": 90
+      },
+      {
+        "id": "extra-sauce",
+        "name": "Extra Herb Oil",
+        "price": 30
+      }
+    ]
+  },
+  {
+    "id": "pizza-04",
+    "categoryId": "pizza",
+    "name": "Spicy Chicken Pizza",
+    "description": "Fiery peri-peri chicken, green chili, red capsicum, sweet corn, and bubbling mozzarella.",
+    "price": 690,
+    "originalPrice": null,
+    "badge": null,
+    "image": "assets/images/food/pizza/spicy-chicken-pizza.svg",
+    "ingredients": [
+      "Pizza Dough",
+      "Peri-Peri Chicken",
+      "Green Chili",
+      "Capsicum",
+      "Sweet Corn",
+      "Mozzarella"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy"
+    ],
+    "preparationTime": "20–24 mins",
+    "isVegetarian": false,
+    "isSpicy": true,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "8\" Personal",
+        "priceDelta": 0
+      },
+      {
+        "label": "12\" Large",
+        "priceDelta": 240
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-cheese",
+        "name": "Extra Cheese",
+        "price": 90
+      },
+      {
+        "id": "less-spicy",
+        "name": "Less Spicy",
+        "price": 0
+      },
+      {
+        "id": "extra-spicy",
+        "name": "Extra Spicy",
+        "price": 35
+      }
+    ]
+  },
+  {
+    "id": "pasta-01",
+    "categoryId": "pasta",
+    "name": "Creamy Chicken Alfredo",
+    "description": "Silky fettuccine tossed in roasted garlic parmesan cream sauce with tender grilled chicken strips and herbs.",
+    "price": 420,
+    "originalPrice": null,
+    "badge": "Best Seller",
+    "image": "assets/images/food/pasta/creamy-chicken-pasta.svg",
+    "ingredients": [
+      "Fettuccine",
+      "Grilled Chicken",
+      "Heavy Cream",
+      "Parmesan",
+      "Roasted Garlic",
+      "Parsley"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy"
+    ],
+    "preparationTime": "18–22 mins",
+    "isVegetarian": false,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": true,
+    "sizes": [
+      {
+        "label": "Standard Bowl",
+        "priceDelta": 0
+      },
+      {
+        "label": "Large Shareable",
+        "priceDelta": 160
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-cheese",
+        "name": "Extra Parmesan",
+        "price": 60
+      },
+      {
+        "id": "extra-chicken",
+        "name": "Extra Chicken",
+        "price": 110
+      },
+      {
+        "id": "extra-sauce",
+        "name": "Garlic Bread (2 pcs)",
+        "price": 70
+      }
+    ]
+  },
+  {
+    "id": "pasta-02",
+    "categoryId": "pasta",
+    "name": "Spicy Naga Pasta",
+    "description": "A Bangladeshi favorite: penne tossed in a bold naga-chili tomato cream sauce with sautéed chicken and olives.",
+    "price": 390,
+    "originalPrice": null,
+    "badge": "Chef's Special",
+    "image": "assets/images/food/pasta/spicy-naga-pasta.svg",
+    "ingredients": [
+      "Penne Pasta",
+      "Naga Chili Sauce",
+      "Chicken",
+      "Black Olives",
+      "Tomato Cream",
+      "Oregano"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy"
+    ],
+    "preparationTime": "18–20 mins",
+    "isVegetarian": false,
+    "isSpicy": true,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Standard Bowl",
+        "priceDelta": 0
+      },
+      {
+        "label": "Large Shareable",
+        "priceDelta": 150
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-cheese",
+        "name": "Extra Cheese",
+        "price": 60
+      },
+      {
+        "id": "less-spicy",
+        "name": "Less Spicy",
+        "price": 0
+      },
+      {
+        "id": "extra-spicy",
+        "name": "Extra Naga Heat",
+        "price": 30
+      }
+    ]
+  },
+  {
+    "id": "pasta-03",
+    "categoryId": "pasta",
+    "name": "Baked Cheese Pasta",
+    "description": "Oven-baked penne bubbling under a golden crust of mozzarella and cheddar with herb chicken ragu.",
+    "price": 450,
+    "originalPrice": 490,
+    "badge": null,
+    "image": "assets/images/food/pasta/baked-cheese-pasta.svg",
+    "ingredients": [
+      "Penne",
+      "Herb Chicken Ragu",
+      "Mozzarella",
+      "Cheddar",
+      "Basil",
+      "Garlic"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy"
+    ],
+    "preparationTime": "22–26 mins",
+    "isVegetarian": false,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Standard Casserole",
+        "priceDelta": 0
+      },
+      {
+        "label": "Large Casserole",
+        "priceDelta": 180
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-cheese",
+        "name": "Extra Baked Cheese",
+        "price": 70
+      },
+      {
+        "id": "extra-sauce",
+        "name": "Garlic Bread (2 pcs)",
+        "price": 70
+      }
+    ]
+  },
+  {
+    "id": "pasta-04",
+    "categoryId": "pasta",
+    "name": "Mushroom Cream Pasta",
+    "description": "Sautéed button mushrooms, thyme, garlic butter, and aged parmesan folded into tender pasta.",
+    "price": 380,
+    "originalPrice": null,
+    "badge": null,
+    "image": "assets/images/food/pasta/mushroom-cream-pasta.svg",
+    "ingredients": [
+      "Spaghetti",
+      "Button Mushrooms",
+      "Cream",
+      "Thyme",
+      "Parmesan",
+      "Garlic"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy"
+    ],
+    "preparationTime": "16–20 mins",
+    "isVegetarian": true,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Standard Bowl",
+        "priceDelta": 0
+      },
+      {
+        "label": "Large Shareable",
+        "priceDelta": 140
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-cheese",
+        "name": "Extra Parmesan",
+        "price": 60
+      },
+      {
+        "id": "extra-sauce",
+        "name": "Extra Cream Sauce",
+        "price": 40
+      }
+    ]
+  },
+  {
+    "id": "rice-01",
+    "categoryId": "rice",
+    "name": "Chicken Fried Rice Platter",
+    "description": "Wok-tossed egg fried rice served with crispy fried chicken, sautéed seasonal vegetables, and house chili sauce.",
+    "price": 380,
+    "originalPrice": null,
+    "badge": null,
+    "image": "assets/images/food/rice/chicken-fried-rice-platter.svg",
+    "ingredients": [
+      "Basmati Fried Rice",
+      "Fried Chicken",
+      "Egg",
+      "Mixed Vegetables",
+      "Spring Onion"
+    ],
+    "allergens": [
+      "Egg",
+      "Soy",
+      "Gluten"
+    ],
+    "preparationTime": "18–22 mins",
+    "isVegetarian": false,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Regular Platter",
+        "priceDelta": 0
+      },
+      {
+        "label": "Jumbo Platter",
+        "priceDelta": 140
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-chicken",
+        "name": "Extra Fried Chicken",
+        "price": 120
+      },
+      {
+        "id": "extra-sauce",
+        "name": "Extra Chili Oil",
+        "price": 25
+      }
+    ]
+  },
+  {
+    "id": "rice-02",
+    "categoryId": "rice",
+    "name": "BBQ Chicken Rice Bowl",
+    "description": "Herb-butter rice topped with smoky glazed BBQ chicken, charred sweet corn, greens, and toasted sesame.",
+    "price": 350,
+    "originalPrice": null,
+    "badge": "Best Seller",
+    "image": "assets/images/food/rice/bbq-chicken-rice-bowl.svg",
+    "ingredients": [
+      "Herb Butter Rice",
+      "BBQ Chicken",
+      "Charred Corn",
+      "Greens",
+      "Sesame Seeds"
+    ],
+    "allergens": [
+      "Soy",
+      "Sesame"
+    ],
+    "preparationTime": "15–20 mins",
+    "isVegetarian": false,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": true,
+    "sizes": [
+      {
+        "label": "Regular Bowl",
+        "priceDelta": 0
+      },
+      {
+        "label": "Large Bowl",
+        "priceDelta": 110
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-chicken",
+        "name": "Extra BBQ Chicken",
+        "price": 110
+      },
+      {
+        "id": "extra-sauce",
+        "name": "Extra BBQ Glaze",
+        "price": 30
+      }
+    ]
+  },
+  {
+    "id": "rice-03",
+    "categoryId": "rice",
+    "name": "Beef Teriyaki Rice Bowl",
+    "description": "Tender seared beef strips glazed in savory-sweet teriyaki over steamed rice with crisp bok choy and scallions.",
+    "price": 450,
+    "originalPrice": null,
+    "badge": "Chef's Special",
+    "image": "assets/images/food/rice/beef-teriyaki-rice-bowl.svg",
+    "ingredients": [
+      "Steamed Rice",
+      "Seared Beef",
+      "Teriyaki Glaze",
+      "Bok Choy",
+      "Scallions",
+      "Sesame"
+    ],
+    "allergens": [
+      "Soy",
+      "Sesame",
+      "Gluten"
+    ],
+    "preparationTime": "18–22 mins",
+    "isVegetarian": false,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Regular Bowl",
+        "priceDelta": 0
+      },
+      {
+        "label": "Large Bowl",
+        "priceDelta": 130
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-sauce",
+        "name": "Extra Teriyaki Sauce",
+        "price": 35
+      },
+      {
+        "id": "extra-spicy",
+        "name": "Add Chili Flakes",
+        "price": 15
+      }
+    ]
+  },
+  {
+    "id": "rice-04",
+    "categoryId": "rice",
+    "name": "Mixed Fried Rice Platter",
+    "description": "Fragrant mixed fried rice with prawns and chicken, accompanied by chili chicken and coleslaw.",
+    "price": 420,
+    "originalPrice": 460,
+    "badge": null,
+    "image": "assets/images/food/rice/mixed-fried-rice-platter.svg",
+    "ingredients": [
+      "Mixed Fried Rice",
+      "Prawns",
+      "Chicken",
+      "Chili Chicken",
+      "Coleslaw"
+    ],
+    "allergens": [
+      "Shellfish",
+      "Egg",
+      "Soy"
+    ],
+    "preparationTime": "20–24 mins",
+    "isVegetarian": false,
+    "isSpicy": true,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Regular Platter",
+        "priceDelta": 0
+      }
+    ],
+    "addOns": [
+      {
+        "id": "less-spicy",
+        "name": "Less Spicy",
+        "price": 0
+      },
+      {
+        "id": "extra-sauce",
+        "name": "Extra Garlic Sauce",
+        "price": 30
+      }
+    ]
+  },
+  {
+    "id": "starter-01",
+    "categoryId": "starters",
+    "name": "Loaded French Fries",
+    "description": "Crispy golden skin-on fries drizzled with warm cheddar cheese sauce, jalapenos, and herb seasoning.",
+    "price": 220,
+    "originalPrice": null,
+    "badge": null,
+    "image": "assets/images/food/starters/loaded-french-fries.svg",
+    "ingredients": [
+      "Potatoes",
+      "Cheddar Cheese Sauce",
+      "Jalapenos",
+      "Herbs",
+      "Garlic Mayo"
+    ],
+    "allergens": [
+      "Dairy",
+      "Egg"
+    ],
+    "preparationTime": "12–15 mins",
+    "isVegetarian": true,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Regular",
+        "priceDelta": 0
+      },
+      {
+        "label": "Shareable Basket",
+        "priceDelta": 90
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-cheese",
+        "name": "Extra Cheese Sauce",
+        "price": 50
+      },
+      {
+        "id": "extra-chicken",
+        "name": "Add Diced Chicken",
+        "price": 90
+      }
+    ]
+  },
+  {
+    "id": "starter-02",
+    "categoryId": "starters",
+    "name": "Crispy Chicken Wings",
+    "description": "Six double-fried wings tossed in smoky honey-chili glaze, topped with toasted sesame and spring onions.",
+    "price": 320,
+    "originalPrice": null,
+    "badge": "Best Seller",
+    "image": "assets/images/food/starters/crispy-chicken-wings.webp",
+    "ingredients": [
+      "Chicken Wings",
+      "Honey Chili Glaze",
+      "Sesame",
+      "Spring Onion",
+      "Ranch Dip"
+    ],
+    "allergens": [
+      "Gluten",
+      "Sesame",
+      "Dairy"
+    ],
+    "preparationTime": "15–18 mins",
+    "isVegetarian": false,
+    "isSpicy": true,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "6 Pieces",
+        "priceDelta": 0
+      },
+      {
+        "label": "10 Pieces",
+        "priceDelta": 170
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-sauce",
+        "name": "Extra Ranch Dip",
+        "price": 35
+      },
+      {
+        "id": "less-spicy",
+        "name": "Mild BBQ Glaze",
+        "price": 0
+      },
+      {
+        "id": "extra-spicy",
+        "name": "Extra Spicy Glaze",
+        "price": 25
+      }
+    ]
+  },
+  {
+    "id": "starter-03",
+    "categoryId": "starters",
+    "name": "Chicken Cheese Nachos",
+    "description": "Crunchy corn tortilla chips piled high with seasoned shredded chicken, melted cheese, salsa, and sour cream.",
+    "price": 350,
+    "originalPrice": null,
+    "badge": null,
+    "image": "assets/images/food/starters/chicken-cheese-nachos.svg",
+    "ingredients": [
+      "Corn Tortilla Chips",
+      "Shredded Chicken",
+      "Cheese Sauce",
+      "Fresh Salsa",
+      "Sour Cream"
+    ],
+    "allergens": [
+      "Dairy"
+    ],
+    "preparationTime": "12–16 mins",
+    "isVegetarian": false,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Shareable Tray",
+        "priceDelta": 0
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-cheese",
+        "name": "Extra Cheese",
+        "price": 60
+      },
+      {
+        "id": "extra-spicy",
+        "name": "Add Jalapenos",
+        "price": 30
+      }
+    ]
+  },
+  {
+    "id": "starter-04",
+    "categoryId": "starters",
+    "name": "Chicken Strips",
+    "description": "Golden panko-crusted chicken tenderloins served with honey mustard and smoky house dipping sauce.",
+    "price": 280,
+    "originalPrice": null,
+    "badge": null,
+    "image": "assets/images/food/starters/chicken-strips.svg",
+    "ingredients": [
+      "Chicken Tenderloin",
+      "Panko Crumbs",
+      "Honey Mustard",
+      "Smoky Dip"
+    ],
+    "allergens": [
+      "Gluten",
+      "Egg",
+      "Mustard"
+    ],
+    "preparationTime": "12–15 mins",
+    "isVegetarian": false,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "5 Pieces",
+        "priceDelta": 0
+      },
+      {
+        "label": "8 Pieces",
+        "priceDelta": 140
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-sauce",
+        "name": "Extra Honey Mustard",
+        "price": 30
+      }
+    ]
+  },
+  {
+    "id": "grill-01",
+    "categoryId": "grill",
+    "name": "Peri Peri Grilled Chicken",
+    "description": "Half chicken marinated 24 hours in bird's eye chili, garlic, and lemon, flame-grilled and served with herb butter.",
+    "price": 480,
+    "originalPrice": null,
+    "badge": "Chef's Special",
+    "image": "assets/images/food/grill/peri-peri-grilled-chicken.svg",
+    "ingredients": [
+      "Half Chicken",
+      "Peri-Peri Marinade",
+      "Roasted Garlic",
+      "Charred Lemon",
+      "Herb Butter"
+    ],
+    "allergens": [
+      "Dairy"
+    ],
+    "preparationTime": "22–28 mins",
+    "isVegetarian": false,
+    "isSpicy": true,
+    "isAvailable": true,
+    "isFeatured": true,
+    "sizes": [
+      {
+        "label": "Quarter",
+        "priceDelta": -140
+      },
+      {
+        "label": "Half Chicken",
+        "priceDelta": 0
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-sauce",
+        "name": "Extra Peri-Peri Sauce",
+        "price": 40
+      },
+      {
+        "id": "less-spicy",
+        "name": "Lemon & Herb (Mild)",
+        "price": 0
+      },
+      {
+        "id": "extra-spicy",
+        "name": "Extra Hot Peri-Peri",
+        "price": 25
+      }
+    ]
+  },
+  {
+    "id": "grill-02",
+    "categoryId": "grill",
+    "name": "Smoky BBQ Chicken",
+    "description": "Char-grilled chicken leg and breast basted in house hickory BBQ sauce with grilled corn and garlic mash.",
+    "price": 520,
+    "originalPrice": null,
+    "badge": null,
+    "image": "assets/images/food/grill/smoky-bbq-chicken.svg",
+    "ingredients": [
+      "Chicken",
+      "Hickory BBQ Sauce",
+      "Grilled Corn",
+      "Garlic Mashed Potato"
+    ],
+    "allergens": [
+      "Dairy"
+    ],
+    "preparationTime": "22–26 mins",
+    "isVegetarian": false,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Standard Plate",
+        "priceDelta": 0
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-sauce",
+        "name": "Extra BBQ Sauce",
+        "price": 35
+      }
+    ]
+  },
+  {
+    "id": "grill-03",
+    "categoryId": "grill",
+    "name": "Grilled Beef Steak",
+    "description": "220g prime beef striploin seared to perfection with rosemary butter, roasted baby potatoes, and peppercorn jus.",
+    "price": 950,
+    "originalPrice": null,
+    "badge": "Chef's Special",
+    "image": "assets/images/food/grill/grilled-beef-steak.svg",
+    "ingredients": [
+      "Beef Striploin",
+      "Rosemary Butter",
+      "Baby Potatoes",
+      "Peppercorn Jus",
+      "Grilled Veggies"
+    ],
+    "allergens": [
+      "Dairy"
+    ],
+    "preparationTime": "25–30 mins",
+    "isVegetarian": false,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "220g Medium",
+        "priceDelta": 0
+      },
+      {
+        "label": "220g Well Done",
+        "priceDelta": 0
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-sauce",
+        "name": "Extra Mushroom Pepper Sauce",
+        "price": 60
+      }
+    ]
+  },
+  {
+    "id": "grill-04",
+    "categoryId": "grill",
+    "name": "Mixed Grill Platter",
+    "description": "A hearty platter of peri-peri chicken skewers, grilled beef medallions, sausages, wedges, and garlic pita.",
+    "price": 850,
+    "originalPrice": 950,
+    "badge": null,
+    "image": "assets/images/food/grill/mixed-grill-platter.svg",
+    "ingredients": [
+      "Chicken Skewers",
+      "Beef Medallions",
+      "Chicken Sausage",
+      "Potato Wedges",
+      "Garlic Pita"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy"
+    ],
+    "preparationTime": "25–30 mins",
+    "isVegetarian": false,
+    "isSpicy": true,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "For 2 Guests",
+        "priceDelta": 0
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-sauce",
+        "name": "Extra Garlic Toum",
+        "price": 40
+      }
+    ]
+  },
+  {
+    "id": "dessert-01",
+    "categoryId": "desserts",
+    "name": "Chocolate Brownie",
+    "description": "Fudgy dark chocolate walnut brownie served warm with a drizzle of salted caramel.",
+    "price": 220,
+    "originalPrice": null,
+    "badge": null,
+    "image": "assets/images/food/desserts/chocolate-brownie.svg",
+    "ingredients": [
+      "Dark Chocolate",
+      "Butter",
+      "Walnuts",
+      "Salted Caramel"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy",
+      "Egg",
+      "Tree Nuts"
+    ],
+    "preparationTime": "8–12 mins",
+    "isVegetarian": true,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Single Slice",
+        "priceDelta": 0
+      },
+      {
+        "label": "With Vanilla Ice Cream",
+        "priceDelta": 70
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-sauce",
+        "name": "Extra Hot Fudge",
+        "price": 40
+      }
+    ]
+  },
+  {
+    "id": "dessert-02",
+    "categoryId": "desserts",
+    "name": "Chocolate Lava Cake",
+    "description": "Warm dark chocolate cake with a molten fudge center, paired with vanilla bean ice cream.",
+    "price": 280,
+    "originalPrice": null,
+    "badge": "Best Seller",
+    "image": "assets/images/food/desserts/chocolate-lava-cake.svg",
+    "ingredients": [
+      "70% Dark Chocolate",
+      "Vanilla Bean Ice Cream",
+      "Cocoa",
+      "Butter"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy",
+      "Egg"
+    ],
+    "preparationTime": "12–15 mins",
+    "isVegetarian": true,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": true,
+    "sizes": [
+      {
+        "label": "Standard",
+        "priceDelta": 0
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-sauce",
+        "name": "Extra Scoop Ice Cream",
+        "price": 70
+      }
+    ]
+  },
+  {
+    "id": "dessert-03",
+    "categoryId": "desserts",
+    "name": "Classic Cheesecake",
+    "description": "Velvety baked New York-style cheesecake on a crisp graham crust with berry compote.",
+    "price": 320,
+    "originalPrice": null,
+    "badge": null,
+    "image": "assets/images/food/desserts/classic-cheesecake.svg",
+    "ingredients": [
+      "Cream Cheese",
+      "Graham Crust",
+      "Vanilla",
+      "Strawberry Compote"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy",
+      "Egg"
+    ],
+    "preparationTime": "5–8 mins",
+    "isVegetarian": true,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Slice",
+        "priceDelta": 0
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-sauce",
+        "name": "Extra Berry Compote",
+        "price": 40
+      }
+    ]
+  },
+  {
+    "id": "dessert-04",
+    "categoryId": "desserts",
+    "name": "Ice Cream Sundae",
+    "description": "Two scoops of vanilla and chocolate ice cream layered with roasted nuts, chocolate fudge, and wafer.",
+    "price": 190,
+    "originalPrice": null,
+    "badge": null,
+    "image": "assets/images/food/desserts/ice-cream-sundae.svg",
+    "ingredients": [
+      "Vanilla Ice Cream",
+      "Chocolate Ice Cream",
+      "Roasted Peanuts",
+      "Fudge Sauce",
+      "Wafer"
+    ],
+    "allergens": [
+      "Dairy",
+      "Peanuts",
+      "Gluten"
+    ],
+    "preparationTime": "5–8 mins",
+    "isVegetarian": true,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Regular",
+        "priceDelta": 0
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-sauce",
+        "name": "Extra Chocolate Fudge",
+        "price": 30
+      }
+    ]
+  },
+  {
+    "id": "bev-01",
+    "categoryId": "beverages",
+    "name": "Mint Lemonade",
+    "description": "Freshly squeezed Kagzi lime muddled with garden mint leaves, crushed ice, and a hint of black salt.",
+    "price": 150,
+    "originalPrice": null,
+    "badge": "Best Seller",
+    "image": "assets/images/food/beverages/mint-lemonade.svg",
+    "ingredients": [
+      "Fresh Lime",
+      "Garden Mint",
+      "Sparkling Water",
+      "Cane Sugar",
+      "Crushed Ice"
+    ],
+    "allergens": [],
+    "preparationTime": "5 mins",
+    "isVegetarian": true,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Tall Glass",
+        "priceDelta": 0
+      },
+      {
+        "label": "Pitcher (4 Glasses)",
+        "priceDelta": 350
+      }
+    ],
+    "addOns": []
+  },
+  {
+    "id": "bev-02",
+    "categoryId": "beverages",
+    "name": "Blue Lagoon",
+    "description": "Chilled citrus cooler with blue curacao syrup, fresh lemon juice, and sparkling soda.",
+    "price": 180,
+    "originalPrice": null,
+    "badge": null,
+    "image": "assets/images/food/beverages/blue-lagoon.svg",
+    "ingredients": [
+      "Blue Curacao Syrup",
+      "Fresh Lemon",
+      "Sparkling Soda",
+      "Ice"
+    ],
+    "allergens": [],
+    "preparationTime": "5 mins",
+    "isVegetarian": true,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Tall Glass",
+        "priceDelta": 0
+      }
+    ],
+    "addOns": []
+  },
+  {
+    "id": "bev-03",
+    "categoryId": "beverages",
+    "name": "Cold Coffee",
+    "description": "Rich espresso blended with chilled milk, chocolate drizzle, and creamy foam.",
+    "price": 220,
+    "originalPrice": null,
+    "badge": null,
+    "image": "assets/images/food/beverages/cold-coffee.svg",
+    "ingredients": [
+      "Espresso",
+      "Chilled Milk",
+      "Cocoa",
+      "Ice Cream Foam"
+    ],
+    "allergens": [
+      "Dairy"
+    ],
+    "preparationTime": "6 mins",
+    "isVegetarian": true,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Regular",
+        "priceDelta": 0
+      },
+      {
+        "label": "With Ice Cream Scoop",
+        "priceDelta": 50
+      }
+    ],
+    "addOns": []
+  },
+  {
+    "id": "bev-04",
+    "categoryId": "beverages",
+    "name": "Strawberry Milkshake",
+    "description": "Thick, creamy shake blended with sweet strawberries, vanilla ice cream, and whipped cream.",
+    "price": 240,
+    "originalPrice": null,
+    "badge": null,
+    "image": "assets/images/food/beverages/strawberry-milkshake.svg",
+    "ingredients": [
+      "Strawberries",
+      "Vanilla Ice Cream",
+      "Whole Milk",
+      "Whipped Cream"
+    ],
+    "allergens": [
+      "Dairy"
+    ],
+    "preparationTime": "6 mins",
+    "isVegetarian": true,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "Tall Glass",
+        "priceDelta": 0
+      }
+    ],
+    "addOns": []
+  },
+  {
+    "id": "combo-01",
+    "categoryId": "combos",
+    "name": "Solo Adda Combo",
+    "description": "1 Classic Chicken Burger, regular crispy fries, 2 chicken wings, and 1 Mint Lemonade.",
+    "price": 399,
+    "originalPrice": 490,
+    "badge": "Best Seller",
+    "image": "assets/images/food/combos/solo-adda-combo.svg",
+    "ingredients": [
+      "Classic Chicken Burger",
+      "Crispy Fries",
+      "2 Chicken Wings",
+      "Mint Lemonade"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy",
+      "Egg"
+    ],
+    "preparationTime": "18–22 mins",
+    "isVegetarian": false,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "For 1 Person",
+        "priceDelta": 0
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-cheese",
+        "name": "Add Extra Cheese",
+        "price": 50
+      },
+      {
+        "id": "extra-sauce",
+        "name": "Extra Dipping Sauce",
+        "price": 30
+      }
+    ]
+  },
+  {
+    "id": "combo-02",
+    "categoryId": "combos",
+    "name": "Duo Adda Combo",
+    "description": "2 Classic Burgers, 1 Creamy Chicken Alfredo Pasta, Loaded Fries, and 2 Mint Lemonades.",
+    "price": 749,
+    "originalPrice": 920,
+    "badge": null,
+    "image": "assets/images/food/combos/duo-adda-combo.svg",
+    "ingredients": [
+      "2 Classic Burgers",
+      "Creamy Alfredo Pasta",
+      "Loaded Fries",
+      "2 Mint Lemonades"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy",
+      "Egg"
+    ],
+    "preparationTime": "22–26 mins",
+    "isVegetarian": false,
+    "isSpicy": false,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "For 2 Guests",
+        "priceDelta": 0
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-cheese",
+        "name": "Extra Cheese",
+        "price": 60
+      }
+    ]
+  },
+  {
+    "id": "combo-03",
+    "categoryId": "combos",
+    "name": "Friends Adda Combo",
+    "description": "2 Classic Chicken Burgers, 2 Crispy Chicken Burgers, 1 Large BBQ Chicken Pizza, Loaded Fries, and 4 Mint Lemonades.",
+    "price": 1299,
+    "originalPrice": 1550,
+    "badge": "Best Seller",
+    "image": "assets/images/food/combos/adda-combo-banner.webp",
+    "ingredients": [
+      "4 Burgers",
+      "Large BBQ Chicken Pizza",
+      "Loaded Fries",
+      "4 Mint Lemonades"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy",
+      "Egg"
+    ],
+    "preparationTime": "25–30 mins",
+    "isVegetarian": false,
+    "isSpicy": true,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "For 4 Friends",
+        "priceDelta": 0
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-sauce",
+        "name": "Extra Sauce Platter",
+        "price": 60
+      }
+    ]
+  },
+  {
+    "id": "combo-04",
+    "categoryId": "combos",
+    "name": "Family Adda Feast",
+    "description": "Peri Peri Grilled Chicken, Chicken Fried Rice Platter, Creamy Alfredo, Baked Cheese Pasta, 6 Wings, and 4 Drinks.",
+    "price": 1899,
+    "originalPrice": 2250,
+    "badge": "Chef's Special",
+    "image": "assets/images/food/combos/family-adda-feast.svg",
+    "ingredients": [
+      "Peri Peri Chicken",
+      "Fried Rice Platter",
+      "2 Pastas",
+      "6 Crispy Wings",
+      "4 Beverages"
+    ],
+    "allergens": [
+      "Gluten",
+      "Dairy",
+      "Egg",
+      "Soy"
+    ],
+    "preparationTime": "30–35 mins",
+    "isVegetarian": false,
+    "isSpicy": true,
+    "isAvailable": true,
+    "isFeatured": false,
+    "sizes": [
+      {
+        "label": "For 4–6 Family",
+        "priceDelta": 0
+      }
+    ],
+    "addOns": [
+      {
+        "id": "extra-sauce",
+        "name": "Extra Garlic Bread (4 pcs)",
+        "price": 120
+      }
+    ]
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "gal-01",
+    "category": "Food",
+    "title": "The Signature Adda Spread",
+    "caption": "Freshly prepared burgers, wood-fired pizza, and house drinks served warm.",
+    "image": "assets/images/hero/hero-food-table.webp",
+    "tall": true
+  },
+  {
+    "id": "gal-02",
+    "category": "Interior",
+    "title": "Terracotta & Forest Booths",
+    "caption": "Our main dining room in Banani designed for relaxed conversations.",
+    "image": "assets/images/interior/restaurant-interior-01.svg",
+    "tall": false
+  },
+  {
+    "id": "gal-03",
+    "category": "Dining Experience",
+    "title": "Evening Adda Session",
+    "caption": "Warm lighting, shared plates, and unhurried evenings with friends.",
+    "image": "assets/images/interior/adda-friends-dining.webp",
+    "tall": true
+  },
+  {
+    "id": "gal-04",
+    "category": "Food",
+    "title": "Classic Chicken Burger",
+    "caption": "Toasted brioche, melted cheddar, and terracotta house mayo.",
+    "image": "assets/images/food/burgers/classic-chicken-burger.webp",
+    "tall": false
+  },
+  {
+    "id": "gal-05",
+    "category": "Food",
+    "title": "BBQ Chicken Pizza",
+    "caption": "Hand-stretched dough baked crisp with smoky grilled chicken.",
+    "image": "assets/images/food/pizza/bbq-chicken-pizza.webp",
+    "tall": false
+  },
+  {
+    "id": "gal-06",
+    "category": "Events",
+    "title": "Friends Adda Combo Platter",
+    "caption": "Built for campus reunions, birthdays, and weekend hangouts.",
+    "image": "assets/images/food/combos/adda-combo-banner.webp",
+    "tall": true
+  },
+  {
+    "id": "gal-07",
+    "category": "Food",
+    "title": "Creamy Chicken Alfredo",
+    "caption": "Silky parmesan cream sauce tossed with herbs and grilled chicken.",
+    "image": "assets/images/food/pasta/creamy-chicken-pasta.svg",
+    "tall": false
+  },
+  {
+    "id": "gal-08",
+    "category": "Kitchen",
+    "title": "Open-Flame Grill",
+    "caption": "24-hour marinated cuts seared over open wood-fire flames.",
+    "image": "assets/images/interior/cooking-flame-kitchen.webp",
+    "tall": false
+  },
+  {
+    "id": "gal-09",
+    "category": "Food",
+    "title": "BBQ Chicken Rice Bowl",
+    "caption": "Fragrant herb-butter rice with smoky glazed chicken and charred corn.",
+    "image": "assets/images/food/rice/bbq-chicken-rice-bowl.svg",
+    "tall": false
+  },
+  {
+    "id": "gal-10",
+    "category": "Food",
+    "title": "Crispy Glazed Wings",
+    "caption": "Double-fried wings tossed in honey-chili glaze and sesame.",
+    "image": "assets/images/food/starters/crispy-chicken-wings.webp",
+    "tall": false
+  },
+  {
+    "id": "gal-11",
+    "category": "Food",
+    "title": "Molten Chocolate Lava Cake",
+    "caption": "Warm dark chocolate cake paired with vanilla bean ice cream.",
+    "image": "assets/images/food/desserts/chocolate-lava-cake.svg",
+    "tall": true
+  },
+  {
+    "id": "gal-12",
+    "category": "Drinks",
+    "title": "Fresh Mint Lemonade",
+    "caption": "Kagzi lime, garden mint, and crushed ice for warm Dhaka afternoons.",
+    "image": "assets/images/food/beverages/mint-lemonade.svg",
+    "tall": false
+  },
+  {
+    "id": "gal-13",
+    "category": "Food",
+    "title": "Smoky Beef Burger",
+    "caption": "Flame-seared beef patty with caramelized onions and aged cheddar.",
+    "image": "assets/images/food/burgers/smoky-beef-burger.svg",
+    "tall": false
+  },
+  {
+    "id": "gal-14",
+    "category": "Food",
+    "title": "Spicy Naga Pasta",
+    "caption": "Local naga heat balanced with rich tomato cream and olives.",
+    "image": "assets/images/food/pasta/spicy-naga-pasta.svg",
+    "tall": false
+  },
+  {
+    "id": "gal-15",
+    "category": "Kitchen",
+    "title": "Char-Grilled Beef Steak",
+    "caption": "220g striploin basted with rosemary butter in the open kitchen.",
+    "image": "assets/images/cutouts/hero-grilled-steak-platter.webp",
+    "tall": true
+  },
+  {
+    "id": "gal-16",
+    "category": "Drinks",
+    "title": "Iced Cold Coffee",
+    "caption": "Espresso blended with chilled milk and cocoa foam.",
+    "image": "assets/images/food/beverages/cold-coffee.svg",
+    "tall": false
+  },
+  {
+    "id": "gal-17",
+    "category": "Dining Experience",
+    "title": "Loaded Fries & Nachos",
+    "caption": "Table favorites meant for sharing across the booth.",
+    "image": "assets/images/food/starters/loaded-french-fries.svg",
+    "tall": false
+  },
+  {
+    "id": "gal-18",
+    "category": "Events",
+    "title": "Family Adda Feast",
+    "caption": "Weekend family dinners with platters, grills, and desserts.",
+    "image": "assets/images/food/combos/family-adda-feast.svg",
+    "tall": false
+  },
+  {
+    "id": "gal-19",
+    "category": "Interior",
+    "title": "Golden Hour Dining",
+    "caption": "Soft afternoon light across our oak tables and greenery.",
+    "image": "assets/images/interior/restaurant-interior-01.svg",
+    "tall": false
+  },
+  {
+    "id": "gal-20",
+    "category": "Drinks",
+    "title": "Blue Lagoon Cooler",
+    "caption": "Refreshing citrus sparkle served chilled.",
+    "image": "assets/images/food/beverages/blue-lagoon.svg",
+    "tall": false
+  }
+]

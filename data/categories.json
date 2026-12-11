@@ -1,0 +1,56 @@
+[
+  {
+    "id": "burgers",
+    "name": "Burgers",
+    "description": "Brioche buns, juicy patties, and bold house sauces.",
+    "image": "assets/images/food/burgers/classic-chicken-burger.webp"
+  },
+  {
+    "id": "pizza",
+    "name": "Pizza",
+    "description": "Hand-stretched crust baked crisp with rich toppings.",
+    "image": "assets/images/food/pizza/bbq-chicken-pizza.webp"
+  },
+  {
+    "id": "pasta",
+    "name": "Pasta",
+    "description": "Creamy alfredo, fiery naga, and baked cheese favorites.",
+    "image": "assets/images/food/pasta/creamy-chicken-pasta.svg"
+  },
+  {
+    "id": "rice",
+    "name": "Rice Bowls & Platters",
+    "description": "Hearty bowls and sizzling fried rice platters.",
+    "image": "assets/images/food/rice/bbq-chicken-rice-bowl.svg"
+  },
+  {
+    "id": "starters",
+    "name": "Snacks & Starters",
+    "description": "Shareable bites made for long table conversations.",
+    "image": "assets/images/food/starters/crispy-chicken-wings.webp"
+  },
+  {
+    "id": "grill",
+    "name": "Grill & BBQ",
+    "description": "Flame-kissed cuts marinated in spices and herbs.",
+    "image": "assets/images/food/grill/peri-peri-grilled-chicken.svg"
+  },
+  {
+    "id": "desserts",
+    "name": "Desserts",
+    "description": "Warm molten cakes, cheesecakes, and sweet finishes.",
+    "image": "assets/images/food/desserts/chocolate-lava-cake.svg"
+  },
+  {
+    "id": "beverages",
+    "name": "Beverages",
+    "description": "Refreshing coolers, cold brews, and creamy shakes.",
+    "image": "assets/images/food/beverages/mint-lemonade.svg"
+  },
+  {
+    "id": "combos",
+    "name": "Adda Combos",
+    "description": "Curated group feasts built for friends and family.",
+    "image": "assets/images/food/combos/adda-combo-banner.webp"
+  }
+]
