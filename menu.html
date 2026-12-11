@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — ADDA &amp; BITES</title>
+  <meta name="description" content="Explore 36+ dishes across 9 categories at ADDA & BITES: burgers, pizza, pasta, rice bowls, starters, grill & BBQ, desserts, beverages, and Adda Combos.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/branding/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap"></noscript>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">All Prices in BDT</span>
+        <h1>Our Complete Menu</h1>
+        <p>Filter by category, search by dish or ingredient, or customize portion sizes and add-ons before adding to your cart.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="menu-toolbar">
+          <div class="filter-tabs" id="menu-category-tabs" role="tablist" aria-label="Menu Categories"></div>
+          <div class="menu-controls-row">
+            <input type="search" id="menu-search" class="menu-search" placeholder="Search dishes or ingredients (e.g., naga, beef, burger)..." aria-label="Search menu">
+            <select id="menu-sort" class="menu-sort" aria-label="Sort dishes">
+              <option value="featured">Sort: Recommended</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+            <label class="toggle-chip">
+              <input type="checkbox" id="filter-veg">
+              <span>Vegetarian</span>
+            </label>
+            <label class="toggle-chip">
+              <input type="checkbox" id="filter-spicy">
+              <span>Spicy</span>
+            </label>
+            <button type="button" class="btn btn--ghost btn--sm" id="menu-clear-filters">Clear Filters</button>
+          </div>
+        </div>
+
+        <div class="menu-meta-bar">
+          <span id="menu-count">Loading menu...</span>
+          <span>Click any dish for sizes &amp; customizations</span>
+        </div>
+
+        <div class="food-grid" id="menu-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script defer src="js/config.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/api-service.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/navigation.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/food-details.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/menu.js"></script>
+</body>
+</html>

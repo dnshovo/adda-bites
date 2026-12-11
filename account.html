@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Account — ADDA &amp; BITES</title>
+  <meta name="description" content="View your saved orders, reservations, and favorite dishes at ADDA & BITES.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/branding/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap"></noscript>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Your Profile</span>
+        <h1>Customer Account</h1>
+        <p>Manage your local profile, saved orders, reservations, and favorite dishes.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="account-auth-section" class="panel-card" style="max-width: 540px; margin-inline: auto;">
+          <div class="filter-tabs" style="margin-bottom: 1.5rem;">
+            <button type="button" class="filter-tab is-active" id="tab-signin">Sign In</button>
+            <button type="button" class="filter-tab" id="tab-signup">Create Profile</button>
+          </div>
+
+          <form id="demo-signin-form">
+            <div class="form-field">
+              <label for="signin-email">Email Address</label>
+              <input type="email" id="signin-email" required placeholder="guest@example.com">
+            </div>
+            <p class="muted-note">Note: Profiles are stored locally in your browser; no password is required or sent to a server.</p>
+            <button type="submit" class="btn btn--primary btn--block">Continue</button>
+          </form>
+
+          <form id="demo-signup-form" hidden>
+            <div class="form-field">
+              <label for="signup-name">Full Name</label>
+              <input type="text" id="signup-name" required placeholder="Your name">
+            </div>
+            <div class="form-field">
+              <label for="signup-email">Email Address</label>
+              <input type="email" id="signup-email" required placeholder="you@example.com">
+            </div>
+            <div class="form-field">
+              <label for="signup-phone">Phone Number</label>
+              <input type="tel" id="signup-phone" placeholder="+880 1700-000000">
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">Create Profile</button>
+          </form>
+        </div>
+
+        <div id="account-profile-section" hidden>
+          <div class="panel-card" style="margin-bottom: 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+            <div>
+              <h2 id="profile-user-name" style="margin-top: 0.4rem;">Guest</h2>
+              <p class="muted-note" style="margin: 0;"><span id="profile-user-email"></span> &bull; <span id="profile-user-phone"></span></p>
+            </div>
+            <button type="button" class="btn btn--ghost" id="demo-signout-btn">Sign Out</button>
+          </div>
+
+          <div class="two-col-layout" style="margin-bottom: 2.5rem;">
+            <div class="panel-card">
+              <h3>Order History</h3>
+              <div class="history-list" id="account-orders-list"></div>
+            </div>
+            <div class="panel-card">
+              <h3>Reservation History</h3>
+              <div class="history-list" id="account-reservations-list"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="section-head">
+              <div>
+                <span class="eyebrow">Saved Locally</span>
+                <h2>Favorite Dishes</h2>
+              </div>
+              <a href="menu.html" class="btn btn--secondary btn--sm">Browse Menu</a>
+            </div>
+            <div class="food-grid" id="account-favorites-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script defer src="js/config.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/api-service.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/navigation.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/food-details.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/account.js"></script>
+</body>
+</html>
